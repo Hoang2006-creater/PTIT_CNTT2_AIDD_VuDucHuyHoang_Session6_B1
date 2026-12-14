@@ -1,6 +1,11 @@
 import {createServer} from 'node:http';
 import {db} from './db.js';
 
+const isRealDate = (value) => {
+  const d = new Date(value + 'T00:00:00Z');
+  return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === value;
+};
+
 const send = (response, status, body) => {
   response.writeHead(status, {'content-type': 'application/json; charset=utf-8'});
   response.end(JSON.stringify(body));
@@ -26,7 +31,7 @@ createServer(async (request, response) => {
     let raw = '';
     for await (const chunk of request) raw += chunk;
     const {roomId, owner, title, date, startTime, endTime} = JSON.parse(raw);
-    if (!roomId || !owner || !title || !date || !startTime || !endTime || endTime <= startTime) {
+    if (!roomId || !owner || !title || !date || !startTime || !endTime || endTime <= startTime || !/^\d{4}-\d{2}-\d{2}$/.test(date) || !isRealDate(date)) {
       return send(response, 400, {error: 'Thông tin chưa hợp lệ'});
     }
     const clash = db

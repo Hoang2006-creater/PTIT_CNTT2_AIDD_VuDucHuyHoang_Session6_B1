@@ -5,7 +5,7 @@ Thiết kế tham chiếu: `docs/design/rooms.png` (Phòng họp), `docs/design/
 ## Quyết định (mỗi dòng kiểm được trên web)
 
 1. **Màu chủ đạo `#b3121b`**: nút chính, mục đang chọn trên thanh điều hướng (gạch chân + chữ đỏ), tiêu đề thương hiệu. Không dùng màu chính khác.
-2. **Ngày hiển thị `dd/mm/yyyy`** (vd 14/12/2026) ở mọi nơi người dùng nhìn thấy. Dữ liệu/API giữ `yyyy-mm-dd`. Ô nhập ngày cũng phải hiện `dd/mm/yyyy` bất kể ngôn ngữ trình duyệt: không dùng `<input type="date">` (nó hiện theo locale, vd `12/16/2026`).
+2. **Ngày hiển thị `dd/mm/yyyy`** (vd 14/12/2026) ở mọi nơi người dùng nhìn thấy. Dữ liệu/API giữ `yyyy-mm-dd`. Ô nhập ngày cũng phải hiện `dd/mm/yyyy` bất kể ngôn ngữ trình duyệt: không dùng `<input type="date">` (nó hiện theo locale, vd `12/16/2026`). Ngày không có thật (vd `31/02/2026`) bị server từ chối bằng "Thông tin chưa hợp lệ".
 3. **Danh sách là thẻ (card) trên mọi màn**, không dùng `<table>`. Chiều rộng 375px không bị cuộn ngang.
 4. **Hủy lịch = đổi trạng thái thành `cancelled`**, hiển thị nhãn "Đã hủy". Không `DELETE` dòng; lịch đã hủy vẫn nằm trong danh sách và nút "Hủy lịch" biến mất.
 5. **Hỏi xác nhận trước khi hủy** (hộp thoại tiếng Việt, có "Không hủy" để quay lại). Chọn không thì trạng thái không đổi.

@@ -1,0 +1,59 @@
+[
+ [
+  "31/02/2026",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "45/13/2026",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "29/02/2027 khong nhuan",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "00/12/2026",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "29/02/2028 nhuan hop le",
+  "Đã đặt phòng"
+ ],
+ [
+  "17/12/2026 hop le",
+  "Đã đặt phòng"
+ ],
+ [
+  "7/1/2027 hop le",
+  "Đã đặt phòng"
+ ],
+ [
+  "raw API 2026-02-31",
+  {
+   "s": 400,
+   "t": "{\"error\":\"Thông tin chưa hợp lệ\"}"
+  }
+ ],
+ [
+  "raw API 2026-13-45",
+  {
+   "s": 400,
+   "t": "{\"error\":\"Thông tin chưa hợp lệ\"}"
+  }
+ ],
+ [
+  "raw API abc",
+  {
+   "s": 400,
+   "t": "{\"error\":\"Thông tin chưa hợp lệ\"}"
+  }
+ ],
+ [
+  "server alive",
+  200
+ ],
+ [
+  "mine text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nLịch của tôi\nHọp nhóm tuần\n\nPhòng Sen\n\n14/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch\nDemo cho khách\n\nPhòng Mai\n\n15/12/2026 · 14:00–15:30\n\nĐã đặt\nHủy lịch\nHợp lệ\n\nPhòng Sen\n\n17/12/2026 · 15:00–16:00\n\nĐã đặt\nHủy lịch\nNgắn\n\nPhòng Sen\n\n07/01/2027 · 15:00–16:00\n\nĐã đặt\nHủy lịch\nNhuận\n\nPhòng Sen\n\n29/02/2028 · 15:00–16:00\n\nĐã đặt\nHủy lịch"
+ ]
+]
