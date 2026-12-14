@@ -1,0 +1,243 @@
+[
+ [
+  "initial nav buttons",
+  [
+   "Đặt phòng",
+   "Phòng họp",
+   "Lịch của tôi"
+  ]
+ ],
+ [
+  "initial text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nĐặt phòng\nPhòng \nPhòng Sen\nPhòng Trúc\nPhòng Mai\nNội dung \nNgày \nTừ \nĐến \nĐặt phòng"
+ ],
+ [
+  "color of h1/brand/nav active",
+  {
+   "h1": "rgb(17, 24, 39)",
+   "active": [
+    "rgb(179, 18, 27)",
+    "rgb(179, 18, 27)",
+    "3px",
+    "rgba(0, 0, 0, 0)"
+   ],
+   "primary": [
+    "Đặt phòng:rgba(0, 0, 0, 0)",
+    "Phòng họp:rgba(0, 0, 0, 0)",
+    "Lịch của tôi:rgba(0, 0, 0, 0)",
+    "Đặt phòng:rgb(179, 18, 27)"
+   ]
+  }
+ ],
+ [
+  "tables on page",
+  0
+ ],
+ [
+  "click nav Đặt phòng",
+  true
+ ],
+ [
+  "form text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nĐặt phòng\nPhòng \nPhòng Sen\nPhòng Trúc\nPhòng Mai\nNội dung \nNgày \nTừ \nĐến \nĐặt phòng"
+ ],
+ [
+  "book OK message",
+  "Đã đặt phòng"
+ ],
+ [
+  "book clash message (expect error vi)",
+  "Phòng đã có người đặt trong giờ này"
+ ],
+ [
+  "book invalid message",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "book empty title message",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "rooms text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nPhòng họp\n‹\nNgày: 14/12/2026\n›\nPhòng Sen\n\nSức chứa: 6 người\n\n09:00–10:00 đã đặt\n\nĐặt phòng này\nPhòng Trúc\n\nSức chứa: 10 người\n\n13:30–14:30 đã đặt\n\nĐặt phòng này\nPhòng Mai\n\nSức chứa: 20 người\n\nCòn trống cả ngày\n\nĐặt phòng này"
+ ],
+ [
+  "rooms: book-this-room button prefill",
+  {
+   "room": "1",
+   "date": "2026-12-14"
+  }
+ ],
+ [
+  "rooms write API POST",
+  {
+   "s": 404,
+   "t": "{\"error\":\"Không tìm thấy\"}"
+  }
+ ],
+ [
+  "rooms write API DELETE",
+  {
+   "s": 404,
+   "t": "{\"error\":\"Không tìm thấy\"}"
+  }
+ ],
+ [
+  "mine text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nLịch của tôi\nHọp nhóm tuần\n\nPhòng Sen\n\n14/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch\nDemo cho khách\n\nPhòng Mai\n\n15/12/2026 · 14:00–15:30\n\nĐã đặt\nHủy lịch\nKiểm thử A1\n\nPhòng Sen\n\n17/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch"
+ ],
+ [
+  "mine tables",
+  0
+ ],
+ [
+  "mine card elements",
+  3
+ ],
+ [
+  "api bookings before",
+  {
+   "s": 200,
+   "t": "[{\"id\":1,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Họp nhóm tuần\",\"date\":\"2026-12-14\",\"startTime\":\"09:00\",\"endTime\":\"10:00\",\"status\":\"booked\"},{\"id\":3,\"roomId\":2,\"roomName\":\"Phòng Trúc\",\"owner\":\"Hà\",\"title\":\"Phỏng vấn\",\"date\":\"2026-12-14\",\"startTime\":\"13:30\",\"endTime\":\"14:30\",\"status\":\"booked\"},{\"id\":2,\"roomId\":3,\"roomName\":\"Phòng Mai\",\"owner\":\"Nam\",\"title\":\"Demo cho khách\",\"date\":\"2026-12-15\",\"startTime\":\"14:00\",\"endTime\":\"15:30\",\"status\":\"booked\"},{\"id\":4,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Kiểm thử A1\",\"date\":\"2026-12-17\",\"startTime\":\"09:00\",\"endTime\":\"10"
+  }
+ ],
+ [
+  "native dialogs after click Hủy lịch",
+  []
+ ],
+ [
+  "dialog text",
+  "Bạn có chắc muốn hủy lịch “Họp nhóm tuần” (14/12/2026, 09:00–10:00) không?\n\nKhông hủy\nHủy lịch"
+ ],
+ [
+  "dialog buttons",
+  [
+   "Không hủy",
+   "Hủy lịch"
+  ]
+ ],
+ [
+  "after decline text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nLịch của tôi\nHọp nhóm tuần\n\nPhòng Sen\n\n14/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch\nDemo cho khách\n\nPhòng Mai\n\n15/12/2026 · 14:00–15:30\n\nĐã đặt\nHủy lịch\nKiểm thử A1\n\nPhòng Sen\n\n17/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch"
+ ],
+ [
+  "api after decline",
+  {
+   "s": 200,
+   "t": "[{\"id\":1,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Họp nhóm tuần\",\"date\":\"2026-12-14\",\"startTime\":\"09:00\",\"endTime\":\"10:00\",\"status\":\"booked\"},{\"id\":3,\"roomId\":2,\"roomName\":\"Phòng Trúc\",\"owner\":\"Hà\",\"title\":\"Phỏng vấn\",\"date\":\"2026-12-14\",\"startTime\":\"13:30\",\"endTime\":\"14:30\",\"status\":\"booked\"},{\"id\":2,\"roomId\":3,\"roomName\":\"Phòng Mai\",\"owner\":\"Nam\",\"title\":\"Demo cho khách\",\"date\":\"2026-12-15\",\"startTime\":\"14:00\",\"endTime\":\"15:30\",\"status\":\"booked\"},{\"id\":4,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Kiểm thử A1\",\"date\":\"2026-12-17\",\"startTime\":\"09:00\",\"endTime\":\"10"
+  }
+ ],
+ [
+  "native dialogs (accept)",
+  []
+ ],
+ [
+  "after cancel text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nLịch của tôi\nHọp nhóm tuần\n\nPhòng Sen\n\n14/12/2026 · 09:00–10:00\n\nĐã hủy\nDemo cho khách\n\nPhòng Mai\n\n15/12/2026 · 14:00–15:30\n\nĐã đặt\nHủy lịch\nKiểm thử A1\n\nPhòng Sen\n\n17/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch"
+ ],
+ [
+  "api after cancel",
+  {
+   "s": 200,
+   "t": "[{\"id\":1,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Họp nhóm tuần\",\"date\":\"2026-12-14\",\"startTime\":\"09:00\",\"endTime\":\"10:00\",\"status\":\"cancelled\"},{\"id\":3,\"roomId\":2,\"roomName\":\"Phòng Trúc\",\"owner\":\"Hà\",\"title\":\"Phỏng vấn\",\"date\":\"2026-12-14\",\"startTime\":\"13:30\",\"endTime\":\"14:30\",\"status\":\"booked\"},{\"id\":2,\"roomId\":3,\"roomName\":\"Phòng Mai\",\"owner\":\"Nam\",\"title\":\"Demo cho khách\",\"date\":\"2026-12-15\",\"startTime\":\"14:00\",\"endTime\":\"15:30\",\"status\":\"booked\"},{\"id\":4,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Kiểm thử A1\",\"date\":\"2026-12-17\",\"startTime\":\"09:00\",\"endTime\":"
+  }
+ ],
+ [
+  "cancel again via API",
+  {
+   "s": 200,
+   "t": "{\"ok\":true}"
+  }
+ ],
+ [
+  "Hủy lịch buttons remaining",
+  2
+ ],
+ [
+  "badges",
+  [
+   "Đã hủy",
+   "Đã đặt",
+   "Đã đặt"
+  ]
+ ],
+ [
+  "after reload text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nLịch của tôi\nHọp nhóm tuần\n\nPhòng Sen\n\n14/12/2026 · 09:00–10:00\n\nĐã hủy\nDemo cho khách\n\nPhòng Mai\n\n15/12/2026 · 14:00–15:30\n\nĐã đặt\nHủy lịch\nKiểm thử A1\n\nPhòng Sen\n\n17/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch"
+ ],
+ [
+  "rebook cancelled slot message (expect Đã đặt phòng)",
+  "Đã đặt phòng"
+ ],
+ [
+  "book over active slot (expect reject vi)",
+  "Phòng đã có người đặt trong giờ này"
+ ],
+ [
+  "book over seeded active (Demo 14:00-15:30) message",
+  "Phòng đã có người đặt trong giờ này"
+ ],
+ [
+  "rooms text after changes",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nPhòng họp\n‹\nNgày: 14/12/2026\n›\nPhòng Sen\n\nSức chứa: 6 người\n\n09:00–10:00 đã đặt\n\nĐặt phòng này\nPhòng Trúc\n\nSức chứa: 10 người\n\n13:30–14:30 đã đặt\n\nĐặt phòng này\nPhòng Mai\n\nSức chứa: 20 người\n\nCòn trống cả ngày\n\nĐặt phòng này"
+ ],
+ [
+  "data.db exists",
+  true
+ ],
+ [
+  "375 overflow landing",
+  {
+   "sw": 375,
+   "cw": 375
+  }
+ ],
+ [
+  "375 overflow Đặt phòng",
+  {
+   "sw": 375,
+   "cw": 375
+  }
+ ],
+ [
+  "375 overflow Phòng họp",
+  {
+   "sw": 375,
+   "cw": 375
+  }
+ ],
+ [
+  "375 overflow Lịch của tôi",
+  {
+   "sw": 375,
+   "cw": 375
+  }
+ ],
+ [
+  "375 mine nav buttons visible",
+  [
+   [
+    "Đặt phòng",
+    20,
+    95
+   ],
+   [
+    "Phòng họp",
+    115,
+    194
+   ],
+   [
+    "Lịch của tôi",
+    214,
+    296
+   ]
+  ]
+ ],
+ [
+  "375 overflow dialog",
+  {
+   "sw": 375,
+   "cw": 375
+  }
+ ]
+]

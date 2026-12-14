@@ -1,0 +1,112 @@
+[
+ [
+  "date field",
+  [
+   [
+    "text",
+    "",
+    ""
+   ],
+   [
+    "text",
+    "16/12/2026",
+    "dd/mm/yyyy"
+   ],
+   [
+    "time",
+    "09:00",
+    ""
+   ],
+   [
+    "time",
+    "10:00",
+    ""
+   ]
+  ]
+ ],
+ [
+  "book typed 17/12/2026",
+  "Đã đặt phòng"
+ ],
+ [
+  "book 7/1/2027 short form",
+  "Đã đặt phòng"
+ ],
+ [
+  "book invalid text abc",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "book empty date",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "book 31/02/2026",
+  "Đã đặt phòng"
+ ],
+ [
+  "book 2026-12-18 iso typed",
+  "Thông tin chưa hợp lệ"
+ ],
+ [
+  "page alive",
+  true
+ ],
+ [
+  "mine text",
+  "Đặt phòng họp\nĐặt phòng\nPhòng họp\nLịch của tôi\nLịch của tôi\nNgày ảo\n\nPhòng Sen\n\n31/02/2026 · 15:00–16:00\n\nĐã đặt\nHủy lịch\nHọp nhóm tuần\n\nPhòng Sen\n\n14/12/2026 · 09:00–10:00\n\nĐã đặt\nHủy lịch\nDemo cho khách\n\nPhòng Mai\n\n15/12/2026 · 14:00–15:30\n\nĐã đặt\nHủy lịch\nGõ ngày 17/12\n\nPhòng Sen\n\n17/12/2026 · 15:00–16:00\n\nĐã đặt\nHủy lịch\nNgày ngắn\n\nPhòng Sen\n\n07/01/2027 · 15:00–16:00\n\nĐã đặt\nHủy lịch"
+ ],
+ [
+  "api",
+  "[{\"id\":6,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Ngày ảo\",\"date\":\"2026-02-31\",\"startTime\":\"15:00\",\"endTime\":\"16:00\",\"status\":\"booked\"},{\"id\":1,\"roomId\":1,\"roomName\":\"Phòng Sen\",\"owner\":\"Nam\",\"title\":\"Họp nhóm tuần\",\"date\":\"2026-12-14\",\"startTime\":\"09:00\",\"endTime\":\"10:00\",\"status\":\"booked\"},{\"id\":3,\"roomId\":2,\"roomName\":\"Phòng Trúc\",\"owner\":\"Hà\",\"title\":\"Phỏng vấn\",\"date\":\"2026-12-14\",\"startTime\":\"13:30\",\"endTime\":\"14:30\",\"status\":\"booked\"},{\"id\":2,\"roomId\":3,\"roomName\":\"Phòng Mai\",\"owner\":\"Nam\",\"title\":\"Demo cho khách\",\"date\":\"2026-12-15\",\"startTime\":\"14:00\",\"endTime\":\"15:30\""
+ ],
+ [
+  "prefill date field",
+  "14/12/2026"
+ ],
+ [
+  "after decline badges",
+  [
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt"
+  ]
+ ],
+ [
+  "after cancel badges",
+  [
+   "Đã hủy",
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt"
+  ]
+ ],
+ [
+  "after reload badges",
+  [
+   "Đã hủy",
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt",
+   "Đã đặt"
+  ]
+ ],
+ [
+  "rebook cancelled slot",
+  "Phòng đã có người đặt trong giờ này"
+ ],
+ [
+  "clash active",
+  "Phòng đã có người đặt trong giờ này"
+ ],
+ [
+  "375 overflow form",
+  {
+   "sw": 375,
+   "cw": 375
+  }
+ ]
+]
